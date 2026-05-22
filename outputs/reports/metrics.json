@@ -1,0 +1,55 @@
+{
+    "dataset_shape": {
+        "rows": 4600,
+        "columns": 18
+    },
+    "feature_columns": [
+        "price",
+        "bedrooms",
+        "bathrooms",
+        "sqft_living",
+        "sqft_lot",
+        "floors",
+        "waterfront",
+        "view",
+        "condition",
+        "sqft_above",
+        "sqft_basement",
+        "yr_built",
+        "yr_renovated",
+        "Date_year",
+        "Date_month",
+        "Date_day",
+        "Date_hour",
+        "Date_minute",
+        "Date_seconde"
+    ],
+    "pca_explained_variance_ratio": [
+        0.9959681533291544,
+        0.004024011066029532
+    ],
+    "kmeans": {
+        "n_samples": 4600,
+        "n_clusters_excluding_noise": 4,
+        "noise_points": 0,
+        "silhouette_score": 0.5880854053791875,
+        "davies_bouldin_score": 0.4444233282650653,
+        "calinski_harabasz_score": 6287.855818891724
+    },
+    "dbscan": {
+        "n_samples": 4600,
+        "n_clusters_excluding_noise": 2,
+        "noise_points": 64,
+        "silhouette_score": 0.8576024031354752,
+        "davies_bouldin_score": 1.7751959551504382,
+        "calinski_harabasz_score": 1064.3014610843634
+    },
+    "agglomerative": {
+        "n_samples": 4600,
+        "n_clusters_excluding_noise": 4,
+        "noise_points": 0,
+        "silhouette_score": 0.5310581859031821,
+        "davies_bouldin_score": 0.5403144602187622,
+        "calinski_harabasz_score": 6563.187618712849
+    }
+}

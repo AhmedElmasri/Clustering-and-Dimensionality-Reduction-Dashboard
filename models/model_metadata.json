@@ -1,0 +1,28 @@
+{
+    "raw_data_file": "clustring_and_dim_red.csv",
+    "feature_columns": [
+        "price",
+        "bedrooms",
+        "bathrooms",
+        "sqft_living",
+        "sqft_lot",
+        "floors",
+        "waterfront",
+        "view",
+        "condition",
+        "sqft_above",
+        "sqft_basement",
+        "yr_built",
+        "yr_renovated",
+        "Date_year",
+        "Date_month",
+        "Date_day",
+        "Date_hour",
+        "Date_minute",
+        "Date_seconde"
+    ],
+    "n_components": 2,
+    "n_clusters": 4,
+    "primary_model": "KMeans after PCA",
+    "notes": "DBSCAN and AgglomerativeClustering are included for analysis. KMeans is saved for inference because it supports predict()."
+}
